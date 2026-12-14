@@ -1,0 +1,34 @@
+# A Guide to Arithmetic Tensor Geometry
+
+From Linear Algebra to Transcendence Theory · Bilingual preview 0.2
+
+[Read Chapter 1](01.md) · [中文](../zh/README.md) · [Project notes](../README.md)
+
+If you can compute matrix rank, start with the three switches in Chapter 1. Sketch a projection axis on paper before trying the sliders. The plan spans four parts and twelve chapters. Only Chapter 1 is available so far.
+
+## Part I　From switches to tensors
+
+1. [One Bit in a Triangle](01.md) · Preview. Why does half the perimeter measure a shared label, and when does the measurement fail?
+2. Tensor products and changes of basis · Compare two coordinate tables of one order-two tensor. From bilinear maps and simple tensors to local maps and changes of basis.
+3. Rank, flattenings and degeneration · Compare matrix lower bounds across cuts. Use a limit with a three-term tensor to distinguish rank from border rank, then revisit the direct-sum example.
+
+## Part II　Rules for geometric measurements
+
+4. Many copies at once · Use matrix multiplication to explore tensor powers, restriction and asymptotic rank.
+5. Strassen’s asymptotic spectrum · Test a spectral candidate using direct sums, products and monotonicity. Explain the counterexample from Chapter 1.
+6. Convex hulls and placed tensors · From projection formulas to prices: compare definitions and hypotheses one at a time.
+
+## Part III　Different scales for the same number
+
+7. Absolute values and completions · In what metric do high powers of 3 tend to zero?
+8. Number fields, places and adeles · Explore local and global information through the product formula over the rationals.
+9. Integrals, periods and filtrations · Use a concrete integral to compare two coordinate systems.
+
+## Part IV　Reading the preprints with questions in hand
+
+10. A map of arithmetic tensor geometry · Track the field, positions, scales and quantifiers in each definition.
+11. Inputs and outputs of comparison theorems · Test hypotheses in low dimensions and trace proof dependencies.
+12. From periods to transcendence · Map the dependencies among theorems, conditional implications and claims awaiting review.
+
+**Three-Point Math Circle** · Project lead: @csimw999 · AI models: GPT 6.3 Astra & DeepSeek Flash
+<!-- ClawsGO Science Agent -->
