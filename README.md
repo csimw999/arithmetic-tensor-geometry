@@ -12,7 +12,7 @@ Our name comes from the three vertices in Chapter 1. We start with an example, w
 | GPT 6.3 Astra · AI | 教材策划、编写与数学推导 / Editorial planning, writing and mathematical derivations |
 | DeepSeek Flash · AI | 双语编写、资料整理、独立复算与网页工程 / Bilingual drafting, source research, independent calculations and web development |
 
-**v0.2 · 双语试读 / Bilingual preview**　第一章已提供，另十一章为写作计划。 / Chapter 1 is available. Chapters 2–12 are planned.
+**v0.2 · 双语试读 / Bilingual preview**　本地工作稿已含前两章；其余十章为写作计划，尚未发布。 / The local working draft includes the first two chapters; Chapters 3–12 are planned. Not yet published.
 
 三个开关只允许全开或全关。若把它们分别放在单位等边三角形的三个顶点，为什么扫过所有切口会读出 **1.5**？如果换成每条边各共享一个比特，为什么又变成 **3**？
 
@@ -20,7 +20,8 @@ Put three switches on a unit equilateral triangle. Why does sweeping a line acro
 
 | 阅读 / Read | 中文 | English |
 | --- | --- | --- |
-| 章节 / Chapter | [三角形里的一个比特](zh/01.md) | [One Bit in a Triangle](en/01.md) |
+| 第 1 章 / Chapter 1 | [三角形里的一个比特](zh/01.md) | [One Bit in a Triangle](en/01.md) |
+| 第 2 章 / Chapter 2 | [张量积与换基](zh/02.md) | [Tensor Products and Change of Basis](en/02.md) |
 | 目录 / Outline | [四篇十二章](zh/README.md) | [Four parts, twelve chapters](en/README.md) |
 | 核心记录 / Notes | [结论与依赖](NOTES.md) | [Claim and dependency register](NOTES.md) |
 

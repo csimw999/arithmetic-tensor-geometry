@@ -2,14 +2,14 @@
 
 From Linear Algebra to Transcendence Theory · Bilingual preview 0.2
 
-[Read Chapter 1](01.md) · [中文](../zh/README.md) · [Project notes](../README.md)
+[Read Chapter 1](01.md) · [Read Chapter 2](02.md) · [中文](../zh/README.md) · [Project notes](../README.md)
 
-If you can compute matrix rank, start with the three switches in Chapter 1. Sketch a projection axis on paper before trying the sliders. The plan spans four parts and twelve chapters. Only Chapter 1 is available so far.
+If you can compute matrix rank, start with the three switches in Chapter 1. Sketch a projection axis on paper before trying the sliders. The plan spans four parts and twelve chapters. The local working draft includes the first two chapters; the rest are planned. Not yet published.
 
 ## Part I　From switches to tensors
 
 1. [One Bit in a Triangle](01.md) · Preview. Why does half the perimeter measure a shared label, and when does the measurement fail?
-2. Tensor products and changes of basis · Compare two coordinate tables of one order-two tensor. From bilinear maps and simple tensors to local maps and changes of basis.
+2. [Tensor products and changes of basis](02.md) · Compare two coordinate tables of one order-two tensor. From bilinear maps and simple tensors to local maps and changes of basis.
 3. Rank, flattenings and degeneration · Compare matrix lower bounds across cuts. Use a limit with a three-term tensor to distinguish rank from border rank, then revisit the direct-sum example.
 
 ## Part II　Rules for geometric measurements
