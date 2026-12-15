@@ -23,12 +23,15 @@ const pad = n => String(n).padStart(2, '0');
 function render(src) {
   src = src.replace(/^<!-- ClawsGO Science Agent -->\s*$/gm, '');
   const formulas = [];
-  src = src.replace(/\$\$\n([^]*?)\n\$\$|\$([^$\n]+)\$/g, (_, block, inline) => {
-    const displayMode = block !== undefined;
-    let el = katex.renderToString(block ?? inline, {displayMode, throwOnError: true, strict: 'error', trust: false});
+  const renderMath = (tex, displayMode) => {
+    let el = katex.renderToString(tex, {displayMode, throwOnError: true, strict: 'error', trust: false});
     if (displayMode) el = `<div class="formula">${el}</div>`;
     return `MATHNODE${formulas.push(el) - 1}END`;
-  });
+  };
+  src = src.replace(/^```math\n([^]*?)\n```$/gm, (_, tex) => renderMath(tex, true));
+  src = src.replace(/\$\$\n([^]*?)\n\$\$/g, (_, tex) => renderMath(tex, true));
+  src = src.replace(/\$`([^`\n]+)`\$/g, (_, tex) => renderMath(tex, false));
+  src = src.replace(/\$([^$\n]+)\$/g, (_, tex) => renderMath(tex, false));
   return md.render(src)
     .replace(/<p>(MATHNODE\d+END)<\/p>/g, '$1')
     .replace(/MATHNODE(\d+)END/g, (_, i) => formulas[i])

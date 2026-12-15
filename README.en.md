@@ -1,0 +1,49 @@
+# A Guide to Arithmetic Tensor Geometry
+
+[简体中文](README.md) | [English](README.en.md)
+
+**Three-Point Math Circle** · [Repository](https://github.com/csimw999/arithmetic-tensor-geometry)
+
+**Read online (GitHub Pages)**　[English direct](https://csimw999.github.io/arithmetic-tensor-geometry/#en-start) · [中文直达](https://csimw999.github.io/arithmetic-tensor-geometry/#zh-start)  
+**Chapters**　[Chapter 1](en/01.md) · [Chapter 2](en/02.md)
+
+Our name comes from the three vertices in Chapter 1. We start with an example, work out the answer, then look for a counterexample that shows where it stops working.
+
+| Team | Contribution |
+| --- | --- |
+| [@csimw999](https://github.com/csimw999) | Project lead, topic selection and publication decisions |
+| GPT 6.3 Astra · AI | Editorial planning, writing and mathematical derivations |
+| DeepSeek Flash · AI | Bilingual drafting, source research, independent calculations and web development |
+
+**v0.2 · Bilingual preview**　The first two chapters are a bilingual preview; the remaining ten are planned.
+
+Put three switches on a unit equilateral triangle. Why does sweeping a line across them give **1.5** when they all share a bit, but **3** when each edge carries its own bit?
+
+| Read | 中文 | English |
+| --- | --- | --- |
+| Chapter 1 · One Bit in a Triangle | [中文](zh/01.md) | [English](en/01.md) |
+| Chapter 2 · Tensor Products and Change of Basis | [中文](zh/02.md) | [English](en/02.md) |
+| Outline · Four parts, twelve chapters | [中文](zh/README.md) | [English](en/README.md) |
+| Register · Claims and dependencies | [中文](NOTES.md) | [English](NOTES.md) |
+
+## Try it
+
+Open the [English page directly](https://csimw999.github.io/arithmetic-tensor-geometry/#en-start), go to §1.3, rotate the projection axis to 90°, then lower the vertex height to 0. Compare the directional width with the sweep integral. You can also download [index.html](index.html) and open it in a browser; for reading this page on GitHub, use the Markdown links above.
+
+## Editorial note
+
+These independent, AI-assisted notes have not undergone human expert review. Matrix rank, projections and elementary integration suffice for the main calculation. A direct-sum example in §1.6 shows a limitation of the sweep integral. We compare special cases with the [Euclidean preprint](https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf). We have not verified its general proof or subsequent number-theoretic claims.
+
+## Building and reporting errors
+
+Node.js 22+ · From the book directory:
+
+```sh
+npm ci --ignore-scripts
+npm run build
+npm test
+```
+
+The web edition embeds the math and fonts for offline reading. Installing dependencies requires network access or a local cache. Edit the Markdown sources in both languages and rebuild. For corrections, include the language, section, original text, proposed change and reasoning. For research claims, cite the version, page, theorem and hypotheses.
+
+<!-- ClawsGO Science Agent -->

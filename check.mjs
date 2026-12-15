@@ -17,7 +17,8 @@ const enFiles = files('en');
 assert.deepEqual(zhFiles.map(f => f.num), enFiles.map(f => f.num), '中英章节文件必须成对一致');
 assert.ok(zhFiles.length > 0, '至少需要一个章节');
 
-const eqs = source => source.match(/\$\$\n[^]*?\n\$\$|\$[^$\n]+\$/g) || [];
+const eqs = source => source.match(/```math\n[^]*?\n```|\$\$\n[^]*?\n\$\$|\$`[^`\n]+`\$|\$[^$\n]+\$/g) || [];
+assert.equal(eqs('$$\na\n$$\n$b$\n```math\nc\n```\n$`d`$').length, 4, '公式提取应兼容旧新语法');
 const sections = source => source.trim().split(/^## /m).slice(1).map(part => {
   const end = part.indexOf('\n');
   return {heading: (end < 0 ? part : part.slice(0, end)).trim()};
@@ -28,6 +29,15 @@ let formulaCount = 0, sectionCount = 0, labCount = 0, answersCount = 0;
 for (let i = 0; i < zhFiles.length; i++) {
   const zhSource = read(`zh/${zhFiles[i].name}`);
   const enSource = read(`en/${enFiles[i].name}`);
+  assert.doesNotMatch(zhSource + '\n' + enSource, /\\operatorname/, `第 ${zhFiles[i].num} 章不得使用 operatorname`);
+  assert.ok(zhSource.includes('```math') && enSource.includes('```math'), `第 ${zhFiles[i].num} 章应使用 math 围栏`);
+  if (zhFiles[i].num === 1) {
+    const matrix = String.raw`\begin{pmatrix}1&0&0&0\\0&0&0&1\end{pmatrix}`;
+    assert.ok(zhSource.includes(matrix) && enSource.includes(matrix), '第 1 章矩阵两行');
+    assert.ok(zhSource.includes('$`B,C`$') && enSource.includes('$`B,C`$'), '第 1 章 B,C 行内');
+    assert.ok(zhSource.includes('定义 1.1 · 切分对数秩（一刀的读数）'), '第 1 章定义 1.1 标题');
+    assert.ok(enSource.includes('Definition 1.1 · Cut log-rank'), 'Chapter 1 Definition 1.1 title');
+  }
   const zhEqs = eqs(zhSource), enEqs = eqs(enSource);
   assert.deepEqual(zhEqs, enEqs, `第 ${zhFiles[i].num} 章中英公式不一致`);
   assert.equal(sections(zhSource).length, sections(enSource).length, `第 ${zhFiles[i].num} 章中英节数不一致`);

@@ -2,9 +2,9 @@
 
 From Linear Algebra to Transcendence Theory · Bilingual preview 0.2
 
-[Read Chapter 1](01.md) · [Read Chapter 2](02.md) · [中文](../zh/README.md) · [Project notes](../README.md)
+[Read Chapter 1](01.md) · [Read Chapter 2](02.md) · [English Pages](https://csimw999.github.io/arithmetic-tensor-geometry/#en-start) · [中文](../zh/README.md) · [Project notes](../README.en.md)
 
-If you can compute matrix rank, start with the three switches in Chapter 1. Sketch a projection axis on paper before trying the sliders. The plan spans four parts and twelve chapters. The local working draft includes the first two chapters; the rest are planned. Not yet published.
+If you can compute matrix rank, start with the three switches in Chapter 1. Sketch a projection axis on paper before trying the sliders. The plan spans four parts and twelve chapters. The first two chapters are a bilingual preview; the rest are planned.
 
 ## Part I　From switches to tensors
 

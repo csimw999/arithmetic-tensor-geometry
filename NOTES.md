@@ -1,6 +1,6 @@
 # 前两章结论与依赖 · Chapters 1–2 claim register
 
-**v0.2** · 第 1 章：[中文](zh/01.md) / [English](en/01.md) · 第 2 章：[中文](zh/02.md) / [English](en/02.md) · [Home](README.md)
+**v0.2** · 第 1 章：[中文](zh/01.md) / [English](en/01.md) · 第 2 章：[中文](zh/02.md) / [English](en/02.md) · [Home](README.md) / [English home](README.en.md)
 
 下表中的“本章推导”表示正文给出了论证。AI 辅助复核不等同于人类专家审校或形式化证明。数字实验只验证特定样例。 / “Derived here” means that the chapter supplies an argument. AI-assisted checks do not constitute expert peer review or a formal proof. Numerical tests cover individual cases only.
 
@@ -26,7 +26,7 @@
 | LEM-003 | §2.4–2.5 · 被动/$N'$：可逆换基列矩阵 $P,Q$；主动：任意 $L,R$ / Passive/$N'$: invertible column change matrices $P,Q$; active: arbitrary $L,R$ | 被动 $M'=P^{-1}MQ^{-\mathsf T}$；主动 $M'=LMR^{\mathsf T}$；$N'$ 的转置 / Passive and active formulas; transpose for $N'$ (derived here) | DEF-002 |
 | LEM-004 | §2.6 · 固定站点 / Fixed sites | 可逆局部映射保持展平秩；不可逆时可降；零输出时秩不等式仍成立 / Invertible local maps preserve flattening rank; noninvertible maps may lower it; rank inequality still holds for zero output (derived here) | LEM-003, matrix rank inequality |
 | LEM-005 | §2.6 · 二阶张量 / Order-two tensors | 张量秩等于矩阵秩，逐点直和下相加 / Tensor rank equals matrix rank and adds under pointwise direct sum (derived here) | DEF-001 |
-| THM-002 | §2.6 · 非平凡二分 / Nontrivial cuts | 逐点直和的展平秩在非平凡切分下相加 / Sitewise direct sum adds flattening ranks for nontrivial cuts (derived here) | DEF-001 |
+| THM-002 | §2.6 · 非平凡二分 / Nontrivial cuts | 逐点直和的展平秩在非平凡切分下相加 / Pointwise direct sum adds flattening ranks for nontrivial cuts (derived here) | DEF-001 |
 | EX-002 | §2.6 · 空/全切分 / Empty and full cuts | 两个非零张量的空切分展平秩为 1，不相加 / Empty-cut flattening rank is 1 for two nonzero tensors, so additivity fails (derived here) | DEF-001（对照 THM-002） / DEF-001 (contrast THM-002) |
 | SRC-002 | §1.6, §2.6 · 正直径有限站点集 / Finite site set of positive diameter | 按欧氏预印本第 2 页 Theorem 1.1 的陈述，价格形如 $W(S)\log_2 F_S(T)$；只核对陈述，一般存在性未核验 / Price has the form $W(S)\log_2 F_S(T)$ per Theorem 1.1, p. 2; statement checked only, general existence not verified | SRC-001 |
 
