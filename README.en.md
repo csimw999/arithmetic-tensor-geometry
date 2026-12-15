@@ -11,7 +11,7 @@ Our name comes from the three vertices in Chapter 1. We start with an example, w
 
 | Team | Contribution |
 | --- | --- |
-| [@csimw999](https://github.com/csimw999) | Project lead, topic selection and publication decisions |
+| Three-Point Math Circle | Topic selection, editorial work and release decisions |
 | GPT 6.3 Astra · AI | Editorial planning, writing and mathematical derivations |
 | DeepSeek Flash · AI | Bilingual drafting, source research, independent calculations and web development |
 
@@ -28,7 +28,13 @@ Put three switches on a unit equilateral triangle. Why does sweeping a line acro
 
 ## Try it
 
-Open the [English page directly](https://csimw999.github.io/arithmetic-tensor-geometry/#en-start), go to §1.3, rotate the projection axis to 90°, then lower the vertex height to 0. Compare the directional width with the sweep integral. You can also download [index.html](index.html) and open it in a browser; for reading this page on GitHub, use the Markdown links above.
+Open the [English Pages](https://csimw999.github.io/arithmetic-tensor-geometry/#en-start), go to §1.3, rotate the projection axis to 90°, then lower the vertex height to 0. Compare the directional width with the sweep integral. You can also download [index.html](index.html) and open it in a browser; for reading this page on GitHub, use the Markdown links above.
+
+## Licensing and reuse
+
+- Original chapters, exercises, solutions, illustrations, outlines, README pages and mathematical notes in [NOTES](NOTES.md): [CC BY-SA 4.0 International](LICENSES/CC-BY-SA-4.0.txt). Commercial use and adaptation are welcome. When sharing, credit the team, link to the source and license, and indicate changes. ShareAlike applies to shared adaptations.
+- Project code `build.mjs`, `reader.js`, `book.css`, and `check.mjs`: [GNU GPL-3.0-or-later](LICENSES/GPL-3.0-or-later.txt).
+- `index.html` parts retain the respective licenses above; KaTeX, its bundled fonts, and other third-party material follow their own terms. AI training, model weights, and generated outputs are not automatically open-sourced. See [Licensing](LICENSING.en.md) · [中文许可说明](LICENSING.md).
 
 ## Editorial note
 

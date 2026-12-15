@@ -30,5 +30,7 @@ If you can compute matrix rank, start with the three switches in Chapter 1. Sket
 11. Inputs and outputs of comparison theorems · Test hypotheses in low dimensions and trace proof dependencies.
 12. From periods to transcendence · Map the dependencies among theorems, conditional implications and claims awaiting review.
 
-**Three-Point Math Circle** · Project lead: @csimw999 · AI models: GPT 6.3 Astra & DeepSeek Flash
+**Project licensing:** textbook content is under [CC BY-SA 4.0](../LICENSES/CC-BY-SA-4.0.txt); build and web code are under [GPL-3.0-or-later](../LICENSES/GPL-3.0-or-later.txt).
+
+**Three-Point Math Circle** · AI models: GPT 6.3 Astra & DeepSeek Flash
 <!-- ClawsGO Science Agent -->

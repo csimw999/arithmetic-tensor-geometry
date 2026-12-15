@@ -1,3 +1,4 @@
+// Licensed under GPL-3.0-or-later: https://www.gnu.org/licenses/gpl-3.0.html
 function measure(h,angle){
   const p=[0,Math.cos(angle),.5*Math.cos(angle)+h*Math.sin(angle)];
   return {p,width:Math.max(...p)-Math.min(...p)};

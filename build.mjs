@@ -1,3 +1,4 @@
+// Licensed under GPL-3.0-or-later: https://www.gnu.org/licenses/gpl-3.0.html
 import {readFileSync as read, writeFileSync, existsSync, readdirSync} from 'node:fs';
 import {createRequire} from 'node:module';
 import {fileURLToPath} from 'node:url';
@@ -48,7 +49,7 @@ function discover(lang) {
 }
 
 function parseChapter(raw) {
-  const chunks = raw.trim().split(/^## /m);
+  const chunks = raw.replace(/^<!-- Licensed under CC BY-SA 4\.0 International: [^\n]+ -->$/m, '').trim().split(/^## /m);
   const intro = chunks.shift();
   const lines = intro.split('\n');
   let title = '';
@@ -146,7 +147,7 @@ function chapterHtml(lang, chapterData, first) {
   <div class="layout"><aside><div class="side-label">${t('本章导览', 'ON THIS PAGE')}</div><nav>${nav}</nav><button class="open-toc">${t('全书目录', 'Book outline')} ↗</button></aside>
   <main>${legacyStart}<div class="hero" data-index="0" data-chapter="${num}"><div class="eyebrow">${eyebrow}</div><h1>${escape(title)}</h1>
   <div class="credit">${t(`第 ${pad(num)} 章　·　双语试读本　/　${VERSION}`, `CHAPTER ${pad(num)}　·　BILINGUAL PREVIEW　/　${VERSION}`)}</div>
-  <div class="byline" style="margin-top:1.2em;font:14px/1.6 var(--sans);color:#466763"><strong>Three-Point Math Circle</strong> · @csimw999<br>${t('协作模型：GPT 6.3 Astra、DeepSeek Flash','AI models: GPT 6.3 Astra &amp; DeepSeek Flash')}</div>
+  <div class="byline" style="margin-top:1.2em;font:14px/1.6 var(--sans);color:#466763"><strong>Three-Point Math Circle</strong><br>${t('协作模型：GPT 6.3 Astra、DeepSeek Flash','AI models: GPT 6.3 Astra &amp; DeepSeek Flash')}</div>
   ${isOpening ? cover(lang) : ''}
   ${render(data.lead)}</div>${sections}<a class="top" href="#${lang}-ch-${num}">↑ ${t('回到章首', 'Back to top')}</a></main></div>
   </div>`;
@@ -164,6 +165,7 @@ function tocSource(lang) {
   }
   return text(file).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (whole, label, target) => {
     if (/^[a-z][a-z0-9+.-]*:/i.test(target)) return whole;
+    if (target.startsWith('../LICENSES/')) return label;
     const filePart = target.split('#')[0];
     const chapterLink = /(?:^|\/)(\d+)\.md$/.exec(filePart);
     if (chapterLink) {
@@ -184,10 +186,17 @@ ${chaptersHtml}
 <dialog><form method="dialog"><button aria-label="${t('关闭', 'Close')}">×</button></form>${render(tocSource(lang))}</dialog></div>`;
 }
 
+function notice(label, file) {
+  const terms = text(join(root, 'LICENSES', file));
+  return `<details><summary>${label}</summary><pre>${escape(terms)}</pre></details>`;
+}
+
 const html = `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>算术张量几何导读 · A Guide to Arithmetic Tensor Geometry</title><style>${css}\n${text(join(root, 'book.css'))}</style></head><body>
 <header><div class="bar"><span class="mark">△</span><strong id="brand">算术张量几何导读</strong><button id="outline">全书目录</button><div class="langs"><button data-lang="zh" aria-pressed="true">中文</button><button data-lang="en" aria-pressed="false">EN</button></div></div><div id="progress"></div></header>
 ${edition('zh')}${edition('en')}
-<footer>Three-Point Math Circle　/　${VERSION}　 ·　<details><summary>制作信息 · Production</summary>ClawsGO Science Agent</details>　 ·　<details><summary>KaTeX · MIT License</summary><pre>${escape(license)}</pre></details></footer>
+<footer>Three-Point Math Circle　/　${VERSION} · <a href="https://github.com/csimw999/arithmetic-tensor-geometry"><span lang="zh">项目源码</span><span lang="en">Source</span></a>
+<div>${notice('<span lang="zh">教材</span><span lang="en">Text</span> · CC BY-SA 4.0', 'CC-BY-SA-4.0.txt')} · ${notice('<span lang="zh">代码</span><span lang="en">Code</span> · GPL-3.0-or-later', 'GPL-3.0-or-later.txt')}</div>
+<details><summary>KaTeX · MIT License</summary><pre>${escape(license)}</pre></details> · ${notice('KaTeX Fonts · SIL OFL 1.1', 'KaTeX-fonts-OFL-1.1.txt')} · <details><summary>制作信息 · Production</summary>ClawsGO Science Harness</details></footer>
 <script>${text(join(root, 'reader.js'))}</script></body></html>`;
 writeFileSync(join(root, 'index.html'), html);
 console.log(`已生成 ${chapters.length} 章双语离线网页（v${VERSION}），字节数：`, Buffer.byteLength(html));

@@ -1,3 +1,4 @@
+// Licensed under GPL-3.0-or-later: https://www.gnu.org/licenses/gpl-3.0.html
 import {readFileSync, existsSync, readdirSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 import {dirname, join} from 'node:path';
@@ -29,6 +30,11 @@ let formulaCount = 0, sectionCount = 0, labCount = 0, answersCount = 0;
 for (let i = 0; i < zhFiles.length; i++) {
   const zhSource = read(`zh/${zhFiles[i].name}`);
   const enSource = read(`en/${enFiles[i].name}`);
+  for (const source of [zhSource, enSource]) {
+    const title = source.match(/^# (.+)$/m)?.[1];
+    assert.ok(title && html.includes(`<h1>${title}</h1>`), '保留章标题');
+    assert.match(source, /^<!-- Licensed under CC BY-SA 4\.0 International: .* -->$/m, '章节源文件许可');
+  }
   assert.doesNotMatch(zhSource + '\n' + enSource, /\\operatorname/, `第 ${zhFiles[i].num} 章不得使用 operatorname`);
   assert.ok(zhSource.includes('```math') && enSource.includes('```math'), `第 ${zhFiles[i].num} 章应使用 math 围栏`);
   if (zhFiles[i].num === 1) {
@@ -69,9 +75,32 @@ assert.equal(count(html, /class="cover"/g), zhFiles.some(file => file.num === 1)
 assert.ok(html.includes('双语试读本　/　0.2') && html.includes('BILINGUAL PREVIEW　/　0.2'), '中英版本标签 0.2');
 assert.ok(html.includes('Three-Point Math Circle　/　0.2'), '页脚版本 0.2');
 assert.ok(html.includes('协作模型：GPT 6.3 Astra、DeepSeek Flash') && html.includes('AI models: GPT 6.3 Astra &amp; DeepSeek Flash'), '双语模型署名');
-assert.doesNotMatch(html.split('<body>')[1].split('<footer>')[0], /ClawsGO/, '正文署名仅列模型');
-assert.ok(html.includes('制作信息 · Production</summary>ClawsGO Science Agent</details>'), '单独记录制作信息');
+assert.doesNotMatch(html.split('<body>')[1].split('<footer>')[0], /ClawsGO|&lt;!-- Licensed under/, '制作和许可标记不露在正文中');
+assert.ok(html.includes('<summary>制作信息 · Production</summary>ClawsGO Science Harness</details>'), '单独记录制作信息');
 assert.ok(html.includes('<summary>KaTeX · MIT License</summary>'), 'KaTeX 许可');
+assert.doesNotMatch(html, /href="\.\.?\/LICENSES\/|href="LICENSES\//, '单文件版无外置许可依赖');
+const footer = html.split('<footer>')[1].split('</footer>')[0];
+for (const [file, label] of [
+  ['CC-BY-SA-4.0.txt', 'CC BY-SA 4.0'], ['GPL-3.0-or-later.txt', 'GPL-3.0-or-later'],
+  ['KaTeX-fonts-OFL-1.1.txt', 'SIL OFL 1.1']
+]) {
+  const terms = read(`LICENSES/${file}`).trim();
+  const notices = [...footer.matchAll(/<pre>([^]*?)<\/pre>/g)].map(m => m[1].trim()
+    .replaceAll('&lt;', '<').replaceAll('&gt;', '>').replaceAll('&quot;', '"').replaceAll('&amp;', '&'));
+  assert.ok(terms && footer.includes(label) && notices.includes(terms), `${file} 离线许可全文`);
+}
+for (const name of ['build.mjs', 'reader.js', 'book.css', 'check.mjs']) {
+  assert.match(read(name), /^(?:\/\/|\/\*) Licensed under GPL-3\.0-or-later:/, name);
+}
+for (const name of ['README.md', 'README.en.md', 'zh/README.md', 'en/README.md', 'LICENSING.md', 'LICENSING.en.md']) {
+  const doc = read(name);
+  assert.ok(doc.includes('Three-Point Math Circle') && doc.includes('CC BY-SA 4.0') && doc.includes('GPL-3.0-or-later'), name);
+  assert.doesNotMatch(doc, /@csimw999/, name);
+  for (const [, target] of doc.matchAll(/\]\((?!https?:|#)([^)#\s]+)/g)) {
+    assert.ok(existsSync(join(root, dirname(name), target)), `${name} → ${target}`);
+  }
+}
+assert.doesNotMatch(html + read('NOTES.md'), /@csimw999/, '署名不含个人 GitHub 用户名');
 assert.ok(html.includes('@media print'), '打印样式');
 
 for (const lang of ['zh', 'en']) {

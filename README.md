@@ -11,7 +11,7 @@
 
 | 小组成员 | 分工 |
 | --- | --- |
-| [@csimw999](https://github.com/csimw999) | 项目发起、选题与发布决策 |
+| Three-Point Math Circle | 选题、教材编审与发布决策 |
 | GPT 6.3 Astra · AI | 教材策划、编写与数学推导 |
 | DeepSeek Flash · AI | 双语编写、资料整理、独立复算与网页工程 |
 
@@ -28,7 +28,13 @@
 
 ## 试一试
 
-从 [中文页直达](https://csimw999.github.io/arithmetic-tensor-geometry/#zh-start) 进入后前往 §1.3，将投影轴转到 90°，然后把顶点高度降为 0，观察方向宽度和扫线量的区别。也可以在本地下载 [index.html](index.html)，用浏览器打开；直接在本页阅读时使用上面的 Markdown 链接。
+从 [中文 Pages](https://csimw999.github.io/arithmetic-tensor-geometry/#zh-start) 进入后前往 §1.3，将投影轴转到 90°，然后把顶点高度降为 0，观察方向宽度和扫线量的区别。也可以在本地下载 [index.html](index.html)，用浏览器打开；直接在本页阅读时使用上面的 Markdown 链接。
+
+## 许可与使用
+
+- 原创章节、习题、解答、图示、目录、自述及 [NOTES](NOTES.md) 中的数学说明采用 [CC BY-SA 4.0 国际版](LICENSES/CC-BY-SA-4.0.txt)。允许商用和改编；分享时须署名、标注来源和许可，并说明改动，分享改编作品时须以相同方式共享。
+- 项目代码 `build.mjs`、`reader.js`、`book.css`、`check.mjs`：[GNU GPL-3.0-or-later](LICENSES/GPL-3.0-or-later.txt)。
+- `index.html` 各部分沿用上述原许可；KaTeX、随附字体和其他第三方遵循各自许可。AI 训练、模型权重或生成输出不自动开源。详见[许可说明](LICENSING.md) · [英文许可说明](LICENSING.en.md)。
 
 ## 读者须知
 

@@ -30,5 +30,7 @@
 11. 比较定理的输入与输出 · 在低维例子里检查假设，追踪证明依赖。
 12. 从周期到超越性 · 区分定理、条件推论和待审查主张，绘出依赖图。
 
-**Three-Point Math Circle** · 项目发起：@csimw999 · 协作模型：GPT 6.3 Astra、DeepSeek Flash
+**项目许可**　教材正文采用 [CC BY-SA 4.0](../LICENSES/CC-BY-SA-4.0.txt)，构建与网页代码采用 [GPL-3.0-or-later](../LICENSES/GPL-3.0-or-later.txt)。
+
+**Three-Point Math Circle** · AI 协作模型：GPT 6.3 Astra、DeepSeek Flash
 <!-- ClawsGO Science Agent -->

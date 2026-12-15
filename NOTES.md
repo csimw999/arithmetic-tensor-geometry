@@ -32,5 +32,5 @@
 
 第 2 章中英文已经独立 AI 数学复核，未经人类专家审校或形式化验证。 / Chapter 2 in both Chinese and English has undergone independent AI mathematical review, but not human expert review or formal verification.
 
-**Three-Point Math Circle** · Project lead: @csimw999 · AI models: GPT 6.3 Astra & DeepSeek Flash
+**Three-Point Math Circle** · AI models: GPT 6.3 Astra & DeepSeek Flash
 <!-- ClawsGO Science Agent -->
