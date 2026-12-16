@@ -5,7 +5,7 @@
 **Three-Point Math Circle** · [Repository](https://github.com/csimw999/arithmetic-tensor-geometry)
 
 **Read online (GitHub Pages)**　[English direct](https://csimw999.github.io/arithmetic-tensor-geometry/#en-start) · [中文直达](https://csimw999.github.io/arithmetic-tensor-geometry/#zh-start)  
-**Chapters**　[Chapter 1](en/01.md) · [Chapter 2](en/02.md)
+**Chapters**　[Chapter 1](en/01.md) · [Chapter 2](en/02.md) · [Chapter 3](en/03.md)
 
 Our name comes from the three vertices in Chapter 1. We start with an example, work out the answer, then look for a counterexample that shows where it stops working.
 
@@ -15,7 +15,7 @@ Our name comes from the three vertices in Chapter 1. We start with an example, w
 | GPT 6.3 Astra · AI | Editorial planning, writing and mathematical derivations |
 | DeepSeek Flash · AI | Bilingual drafting, source research, independent calculations and web development |
 
-**v0.2 · Bilingual preview**　The first two chapters are a bilingual preview; the remaining ten are planned.
+**v0.2 · Bilingual preview**　All three chapters of Part I are available in Chinese and English. The remaining nine are planned.
 
 Put three switches on a unit equilateral triangle. Why does sweeping a line across them give **1.5** when they all share a bit, but **3** when each edge carries its own bit?
 
@@ -23,6 +23,7 @@ Put three switches on a unit equilateral triangle. Why does sweeping a line acro
 | --- | --- | --- |
 | Chapter 1 · One Bit in a Triangle | [中文](zh/01.md) | [English](en/01.md) |
 | Chapter 2 · Tensor Products and Change of Basis | [中文](zh/02.md) | [English](en/02.md) |
+| Chapter 3 · Rank, Flattenings and Degeneration | [中文](zh/03.md) | [English](en/03.md) |
 | Outline · Four parts, twelve chapters | [中文](zh/README.md) | [English](en/README.md) |
 | Register · Claims and dependencies | [中文](NOTES.md) | [English](NOTES.md) |
 

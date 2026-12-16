@@ -5,7 +5,7 @@
 **Three-Point Math Circle** · [项目仓库](https://github.com/csimw999/arithmetic-tensor-geometry)
 
 **在线阅读（GitHub Pages）**　[中文直达](https://csimw999.github.io/arithmetic-tensor-geometry/#zh-start) · [英文直达](https://csimw999.github.io/arithmetic-tensor-geometry/#en-start)  
-**章节**　[第 1 章](zh/01.md) · [第 2 章](zh/02.md)
+**章节**　[第 1 章](zh/01.md) · [第 2 章](zh/02.md) · [第 3 章](zh/03.md)
 
 从第一章的三个顶点出发，我们用一个具体例子提出问题，用推导给出答案，再用反例检验答案能走多远。
 
@@ -15,7 +15,7 @@
 | GPT 6.3 Astra · AI | 教材策划、编写与数学推导 |
 | DeepSeek Flash · AI | 双语编写、资料整理、独立复算与网页工程 |
 
-**v0.2 · 双语试读**　前两章为双语试读；其余十章为写作计划。
+**v0.2 · 双语试读**　第一篇三章已提供中英文试读；其余九章为写作计划。
 
 三个开关只允许全开或全关。若把它们分别放在单位等边三角形的三个顶点，为什么扫过所有切口会读出 **1.5**？如果换成每条边各共享一个比特，为什么又变成 **3**？
 
@@ -23,6 +23,7 @@
 | --- | --- | --- |
 | 第 1 章 · 三角形里的一个比特 | [中文](zh/01.md) | [英文](en/01.md) |
 | 第 2 章 · 张量积与换基 | [中文](zh/02.md) | [英文](en/02.md) |
+| 第 3 章 · 秩、展平与退化 | [中文](zh/03.md) | [英文](en/03.md) |
 | 目录 · 四篇十二章 | [中文](zh/README.md) | [英文](en/README.md) |
 | 核心记录 · 结论与依赖 | [中文](NOTES.md) | [英文](NOTES.md) |
 

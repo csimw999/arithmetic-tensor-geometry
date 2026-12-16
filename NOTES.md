@@ -1,6 +1,6 @@
-# 前两章结论与依赖 · Chapters 1–2 claim register
+# 前三章结论与依赖 · Chapters 1–3 claim register
 
-**v0.2** · 第 1 章：[中文](zh/01.md) / [English](en/01.md) · 第 2 章：[中文](zh/02.md) / [English](en/02.md) · [Home](README.md) / [English home](README.en.md)
+**v0.2** · 第 1 章：[中文](zh/01.md) / [English](en/01.md) · 第 2 章：[中文](zh/02.md) / [English](en/02.md) · 第 3 章：[中文](zh/03.md) / [English](en/03.md) · [Home](README.md) / [English home](README.en.md)
 
 下表中的“本章推导”表示正文给出了论证。AI 辅助复核不等同于人类专家审校或形式化证明。数字实验只验证特定样例。 / “Derived here” means that the chapter supplies an argument. AI-assisted checks do not constitute expert peer review or a formal proof. Numerical tests cover individual cases only.
 
@@ -31,6 +31,26 @@
 | SRC-002 | §1.6, §2.6 · 正直径有限站点集 / Finite site set of positive diameter | 按欧氏预印本第 2 页 Theorem 1.1 的陈述，价格形如 $W(S)\log_2 F_S(T)$；只核对陈述，一般存在性未核验 / Price has the form $W(S)\log_2 F_S(T)$ per Theorem 1.1, p. 2; statement checked only, general existence not verified | SRC-001 |
 
 第 2 章中英文已经独立 AI 数学复核，未经人类专家审校或形式化验证。 / Chapter 2 in both Chinese and English has undergone independent AI mathematical review, but not human expert review or formal verification.
+
+## 第三章结论与依赖 · Chapter 3 claim register
+
+有限维实空间，极限按坐标理解。 / Finite-dimensional real spaces and coordinatewise limits.
+
+| ID | 位置 / Location | 结论与状态 / Claim and status | 依赖 / Uses |
+| --- | --- | --- | --- |
+| DEF-003 | §3.2 | 张量秩是最少简单项数，零张量取空和 / Tensor rank is the minimum number of simple summands; the empty sum represents zero (definition) | DEF-002 |
+| LEM-006 | §3.3 | 任意切分（含空侧）的展平秩给出张量秩下界 / Flattening rank across any cut, including an empty side, bounds tensor rank from below (derived here) | DEF-003, matrix rank subadditivity |
+| EX-003 | §3.4 | W 与 D₂ 的三种非平凡展平秩均为 2，D₂ 的张量秩为 2 / W and D₂ have rank 2 across each nontrivial cut; D₂ has tensor rank 2 (worked example) | LEM-006, DEF-001 |
+| THM-003 | §3.5 | W 的秩为 3：二维切片空间只有一个秩一方向 / W has rank 3: its two-dimensional slice space has only one rank-one direction (derived here) | DEF-003, slice dimension and determinant |
+| DEF-004 | §3.6 定义 3.4 | 实三阶张量的边界秩为收敛到目标的序列所能达到的最小统一秩上界 / Border rank of a real order-three tensor is the least uniform rank bound attainable by a sequence converging to it (definition) | DEF-003 |
+| LEM-007 | §§3.1, 3.6 | 非零参数差商秩至多 2；正整数 n 取参数 1/n 时最大系数误差至多为 1/n / The difference quotient has rank at most 2 for nonzero parameters; at 1/n for positive integer n its maximum entrywise error is at most 1/n (derived in proof) | DEF-003, multilinearity |
+| LEM-008 | §3.6 | W 沿 A 展平的前两列子式为 −1，连续性排除秩至多 1 的逼近序列 / The first two columns of the A flattening of W give a minor of −1; continuity excludes approximation by tensors of rank at most 1 (derived in proof) | DEF-004, LEM-006, EX-003 |
+| THM-004 | §3.6 命题 3.5 | W 的边界秩为 2 / W has border rank 2 (derived here) | DEF-004, LEM-007, LEM-008 |
+| EX-004 | §3.9 第 6 题 | 正整数 n 固定，同站点重组后 W 的 n 次张量幂的边界秩至多为 2ⁿ / For fixed positive integer n the nth tensor power of W regrouped by site has border rank at most 2ⁿ (worked exercise) | DEF-004, LEM-007 |
+
+§3.7 回访 EX-001、THM-002 与 EX-002。对两个非零输入，非平凡切分的对数读数在直和下相加当且仅当两项展平秩均为 2。 / For two nonzero inputs, log-ranks across a nontrivial cut add under pointwise direct sum exactly when both flattening ranks are 2.
+
+第三章双语正文及习题经过独立 AI 数学复核，未经人类专家审校或形式化验证。 / The bilingual text and exercises in Chapter 3 received independent AI mathematical review, but no human expert review or formal verification.
 
 **Three-Point Math Circle** · AI models: GPT 6.3 Astra & DeepSeek Flash
 <!-- ClawsGO Science Agent -->
