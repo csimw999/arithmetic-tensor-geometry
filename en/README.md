@@ -2,9 +2,9 @@
 
 From Linear Algebra to Transcendence Theory · Bilingual preview 0.2
 
-[Read Chapter 1](01.md) · [Read Chapter 2](02.md) · [Read Chapter 3](03.md) · [English Pages](https://csimw999.github.io/arithmetic-tensor-geometry/#en-start) · [中文](../zh/README.md) · [Project notes](../README.en.md)
+[Read Chapter 1](01.md) · [Read Chapter 2](02.md) · [Read Chapter 3](03.md) · [Chapter 4](04.md) · [Chapter 5](05.md) · [Chapter 6](06.md) · [English Pages](https://csimw999.github.io/arithmetic-tensor-geometry/#en-start) · [中文](../zh/README.md) · [Project notes](../README.en.md)
 
-If you can compute matrix rank, start with the three switches in Chapter 1. Sketch a projection axis on paper before trying the sliders. The plan spans four parts and twelve chapters. The first three chapters are a bilingual preview; the rest are planned.
+If you can compute matrix rank, start with the three switches in Chapter 1. Sketch a projection axis on paper before trying the sliders. The plan spans four parts and twelve chapters. The first six chapters are a bilingual preview; the rest are planned.
 
 ## Part I　From switches to tensors
 
@@ -14,9 +14,9 @@ If you can compute matrix rank, start with the three switches in Chapter 1. Sket
 
 ## Part II　Rules for geometric measurements
 
-4. Many copies at once · Use matrix multiplication to explore tensor powers, restriction and asymptotic rank.
-5. Strassen’s asymptotic spectrum · Test a spectral candidate using direct sums, products and monotonicity. Explain the counterexample from Chapter 1.
-6. Convex hulls and placed tensors · From projection formulas to prices: compare definitions and hypotheses one at a time.
+4. [Tensor Powers and Asymptotic Rank](04.md) · Use interpolation to bound the rank of four copies, then pass to asymptotic rank.
+5. [Strassen's Asymptotic Spectrum](05.md) · Test spectral points against direct sums and products, then relate their values to asymptotic rank.
+6. [Convex Hulls and the Geometric Placement of Tensors](06.md) · Move one vertex and track the convex hull, cut weights and three distance tests.
 
 ## Part III　Different scales for the same number
 

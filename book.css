@@ -8,3 +8,4 @@ footer pre{overflow-wrap:anywhere;max-height:55vh;overflow:auto;padding:0 12px}
 .anchor-alias{display:block;height:0;scroll-margin-top:94px}
 main pre{overflow-x:auto;background:#f0f4ef;padding:16px 18px;border-radius:8px;font:14px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;color:#123b40}
 @media print{main pre{break-inside:avoid}}
+main .table{position:relative;max-width:100%;overflow-x:auto} .chapter{min-width:0}
