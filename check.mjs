@@ -152,3 +152,11 @@ assert.equal(ctx.sweep(0).toFixed(3), '1.000');
 console.log(`多章检查通过：${zhFiles.length} 章、${sectionCount} 节；每版公式 ${formulaCount} 处；实验 ${labCount} 处；解答 ${answersCount} 节。`);
 console.log('中英公式与节数一致；目录链接、章节/小节锚点（含旧版 #zh-N）、内嵌资源检查通过。');
 console.log('126 组高度数值测试通过，最大绝对误差', error);
+
+// One embedded projection diagram per language, identical to the Markdown asset.
+const projectionImages = [...html.matchAll(/<img src="data:image\/svg\+xml;base64,([^"]+)"[^>]*class="projection"/g)];
+assert.equal(projectionImages.length, 2);
+for (const [, data] of projectionImages) {
+  assert.deepEqual(Buffer.from(data, 'base64'), readFileSync(new URL('./figures/projection.svg', import.meta.url)));
+}
+assert.doesNotMatch(html, /A--[+]--B|<img src="[.][.]\/figures\//);

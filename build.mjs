@@ -12,6 +12,19 @@ const katexDir = dirname(require.resolve('katex'));
 const VERSION = '0.2';
 const text = file => read(file, 'utf8').replace(/\r\n/g, '\n');
 const md = new MarkdownIt({html: false});
+// Keep the GitHub illustration and the single-file reader on the same artwork.
+const projection = read(join(root, 'figures', 'projection.svg')).toString('base64');
+const renderImage = md.renderer.rules.image;
+md.renderer.rules.image = (tokens, idx, options, env, self) => {
+  const image = tokens[idx];
+  if (image.attrGet('src') === '../figures/projection.svg') {
+    image.attrSet('src', `data:image/svg+xml;base64,${projection}`);
+    image.attrSet('class', 'projection');
+    image.attrSet('width', '480');
+    image.attrSet('height', '318');
+  }
+  return renderImage(tokens, idx, options, env, self);
+};
 const css = text(join(katexDir, 'katex.min.css')).replace(
   /src:url\((fonts\/[^)]+\.woff2)\)[^}]+/g,
   (_, font) => `src:url(data:font/woff2;base64,${read(join(katexDir, font)).toString('base64')}) format("woff2")`

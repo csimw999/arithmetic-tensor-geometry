@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 318" width="480" height="318" role="img" aria-labelledby="title">
+  <title id="title">θ = 0: A → 0, C → ½, B → 1</title>
+  <!-- Three-Point Math Circle · CC BY-SA 4.0 -->
+  <rect width="480" height="318" rx="12" fill="#f1f5f1"/>
+  <path d="M130 223 240 32.4744 350 223Z" fill="#d9ebe4" stroke="#0b625a" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M130 223V261 M240 32.4744V261 M350 223V261" stroke="#52857e" stroke-width="1.6" stroke-dasharray="5 5"/>
+  <path d="M240 248h13v13" fill="none" stroke="#52857e" stroke-width="1.5"/>
+  <path d="M48 261H423" fill="none" stroke="#183337" stroke-width="1.8"/>
+  <path d="M432 261l-12 -5v10Z" fill="#183337"/>
+  <path d="M130 261H350" stroke="#b74a21" stroke-width="4"/>
+  <g fill="#0b625a"><circle cx="130" cy="223" r="5"/><circle cx="240" cy="32.4744" r="5"/><circle cx="350" cy="223" r="5"/></g>
+  <g fill="#b74a21" stroke="#f1f5f1" stroke-width="1.5"><circle cx="130" cy="261" r="6"/><circle cx="240" cy="261" r="6"/><circle cx="350" cy="261" r="6"/></g>
+  <g font-family="Georgia, Times New Roman, serif" font-size="22" text-anchor="middle" fill="#183337">
+    <g font-style="italic"><text x="110" y="229">A</text><text x="260" y="37">C</text><text x="370" y="229">B</text><text x="447" y="267">t</text></g>
+    <text x="82" y="52"><tspan font-style="italic">θ</tspan> = 0</text>
+    <g fill="#943a19"><text x="130" y="295"><tspan font-style="italic">p</tspan><tspan dy="5" font-size="15">A</tspan><tspan dy="-5"> = 0</tspan></text>
+      <text x="240" y="295"><tspan font-style="italic">p</tspan><tspan dy="5" font-size="15">C</tspan><tspan dy="-5"> = ½</tspan></text>
+      <text x="350" y="295"><tspan font-style="italic">p</tspan><tspan dy="5" font-size="15">B</tspan><tspan dy="-5"> = 1</tspan></text></g>
+  </g>
+</svg>
