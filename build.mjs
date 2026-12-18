@@ -143,6 +143,7 @@ function chapterHtml(lang, chapterData, first) {
     ? t('第一篇　/　从开关到张量', 'PART I　/　FROM SWITCHES TO TENSORS')
     : num >= 4 && num <= 6 ? t('第二篇　/　给几何量立规矩', 'PART II　/　RULES FOR GEOMETRIC MEASUREMENTS')
     : num >= 7 && num <= 9 ? t('第三篇　/　同一个数的不同尺度', 'PART III　/　DIFFERENT SCALES FOR THE SAME NUMBER')
+    : num >= 10 && num <= 12 ? t('第四篇　/　带着问题读预印本', 'PART IV　/　READING PREPRINTS WITH QUESTIONS IN MIND')
     : t(`第 ${pad(num)} 章　/　CHAPTER ${pad(num)}`, `CHAPTER ${pad(num)}`);
   const legacyStart = isOpening ? `<span class="anchor-alias" id="${lang}-start"></span>` : '';
   return `<div class="chapter" id="${lang}-ch-${num}" data-chapter="${num}"${first ? '' : ' hidden'}>
