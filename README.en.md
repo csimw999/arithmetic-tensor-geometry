@@ -5,7 +5,7 @@
 **Three-Point Math Circle** · [Repository](https://github.com/csimw999/arithmetic-tensor-geometry)
 
 **Read online (GitHub Pages)**　[English direct](https://csimw999.github.io/arithmetic-tensor-geometry/#en-start) · [中文直达](https://csimw999.github.io/arithmetic-tensor-geometry/#zh-start)  
-**Chapters**　[Chapter 1](en/01.md) · [Chapter 2](en/02.md) · [Chapter 3](en/03.md) · [Chapter 4](en/04.md) · [Chapter 5](en/05.md) · [Chapter 6](en/06.md)
+**Chapters**　[Chapter 1](en/01.md) · [Chapter 2](en/02.md) · [Chapter 3](en/03.md) · [Chapter 4](en/04.md) · [Chapter 5](en/05.md) · [Chapter 6](en/06.md) · [Chapter 7](en/07.md) · [Chapter 8](en/08.md) · [Chapter 9](en/09.md)
 
 Our name comes from the three vertices in Chapter 1. We start with an example, work out the answer, then look for a counterexample that shows where it stops working.
 
@@ -15,7 +15,7 @@ Our name comes from the three vertices in Chapter 1. We start with an example, w
 | GPT 6.3 Astra · AI | Editorial planning, writing and mathematical derivations |
 | DeepSeek Flash · AI | Bilingual drafting, source research, independent calculations and web development |
 
-**v0.2 · Bilingual preview**　Parts I and II cover six chapters in Chinese and English. Chapters 7–12 are planned.
+**v0.2 · Bilingual preview**　Parts I–III are available in Chinese and English. Chapters 10–12 are planned.
 
 Put three switches on a unit equilateral triangle. Why does sweeping a line across them give **1.5** when they all share a bit, but **3** when each edge carries its own bit?
 
@@ -27,6 +27,9 @@ Put three switches on a unit equilateral triangle. Why does sweeping a line acro
 | Chapter 4 · Tensor Powers and Asymptotic Rank | [中文](zh/04.md) | [English](en/04.md) |
 | Chapter 5 · Strassen's Asymptotic Spectrum | [中文](zh/05.md) | [English](en/05.md) |
 | Chapter 6 · Convex Hulls and the Geometric Placement of Tensors | [中文](zh/06.md) | [English](en/06.md) |
+| Chapter 7 · Absolute Values and Completion | [中文](zh/07.md) | [English](en/07.md) |
+| Chapter 8 · Number Fields, Valuations, and Adeles | [中文](zh/08.md) | [English](en/08.md) |
+| Chapter 9 · Integrals, Periods, and Filtrations | [中文](zh/09.md) | [English](en/09.md) |
 | Outline · Four parts, twelve chapters | [中文](zh/README.md) | [English](en/README.md) |
 | Register · Claims and dependencies | [中文](NOTES.md) | [English](NOTES.md) |
 

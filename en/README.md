@@ -2,9 +2,9 @@
 
 From Linear Algebra to Transcendence Theory · Bilingual preview 0.2
 
-[Read Chapter 1](01.md) · [Read Chapter 2](02.md) · [Read Chapter 3](03.md) · [Chapter 4](04.md) · [Chapter 5](05.md) · [Chapter 6](06.md) · [English Pages](https://csimw999.github.io/arithmetic-tensor-geometry/#en-start) · [中文](../zh/README.md) · [Project notes](../README.en.md)
+[Read Chapter 1](01.md) · [Read Chapter 2](02.md) · [Read Chapter 3](03.md) · [Chapter 4](04.md) · [Chapter 5](05.md) · [Chapter 6](06.md) · [Chapter 7](07.md) · [Chapter 8](08.md) · [Chapter 9](09.md) · [English Pages](https://csimw999.github.io/arithmetic-tensor-geometry/#en-start) · [中文](../zh/README.md) · [Project notes](../README.en.md)
 
-If you can compute matrix rank, start with the three switches in Chapter 1. Sketch a projection axis on paper before trying the sliders. The plan spans four parts and twelve chapters. The first six chapters are a bilingual preview; the rest are planned.
+If you can compute matrix rank, start with the three switches in Chapter 1. Sketch a projection axis on paper before trying the sliders. The plan spans four parts and twelve chapters. The first nine chapters are a bilingual preview; the rest are planned.
 
 ## Part I　From switches to tensors
 
@@ -20,9 +20,9 @@ If you can compute matrix rank, start with the three switches in Chapter 1. Sket
 
 ## Part III　Different scales for the same number
 
-7. Absolute values and completions · In what metric do high powers of 3 tend to zero?
-8. Number fields, places and adeles · Explore local and global information through the product formula over the rationals.
-9. Integrals, periods and filtrations · Use a concrete integral to compare two coordinate systems.
+7. [Absolute Values and Completion](07.md) · From divisibility to compatible residues and digit expansions.
+8. [Number Fields, Valuations, and Adeles](08.md) · Compare places over 7, 3 and 2 and derive the product formula for a real quadratic field.
+9. [Integrals, Periods, and Filtrations](09.md) · From walking speed to integral pairings and tensor product filtrations.
 
 ## Part IV　Reading the preprints with questions in hand
 
